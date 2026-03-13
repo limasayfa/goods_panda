@@ -1,0 +1,209 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+}
+  /* container starts here */
+
+.header{
+width: 90%;
+margin: 20px auto;
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 100px;
+}
+.logo{
+    height: 30px;
+}
+.menuicon{
+    height: 30px;
+    cursor: pointer;
+}
+.container{
+    width: 90%;
+    margin: 20px auto;
+}
+     /* first container */
+#firstcont{
+    height: 455px;
+    background: #FEEAE9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 100px;
+}
+
+
+.content{
+padding: 0 40px;
+
+}
+.content h1{
+ font-weight: bold;
+ font-size: 56;
+ margin-bottom: 30px;
+}
+.content p{
+    color:#4E4E4E ;
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 30px;
+}
+.btn{
+    padding: 10px 30px;
+    color: white;
+    background:#FF136F ;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+#prise{
+    color:#FF136F ;
+    font-weight: lighter;
+    font-size: 40px;
+   
+}
+
+
+.img{
+    height: 402px;
+    width: 378px;
+}
+
+/* 2nd container */
+
+
+#secondcont{
+    height: 1300px;
+   
+}
+.categorydiv h2{
+    margin-bottom: 30px;
+}
+
+.category{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+
+.category div{
+    height: 70px;
+    width: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    margin:  10px 0;
+    border-radius: 5px;
+    padding: 5px;
+}
+.category img{
+    height: 100%; 
+}
+.one{
+    background: orange;
+}
+.tow{background: red;}
+.three{background: blue;}
+
+  /* shoes div start */
+  .shoesdiv{
+    margin-bottom: 100px;
+  }
+  
+  .card{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    
+  }
+  .card div{
+       margin: 20px;
+     width: 200px; 
+     padding: 20px; 
+     box-shadow: 1px 2px 5px black;
+  }
+
+  .card img{
+    width: 100%;
+  }
+  .card h4{
+     text-align: center;
+     margin-bottom: 5px;
+  }
+  .card p{
+         padding: 10px;
+        text-align: justify;
+        line-height: 1.0;
+  }
+  .card h3{
+    text-align: center;
+  }
+  .card button{
+    padding: 6px 16px;
+    background: black;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+
+ 
+  }
+
+
+ 
+
+
+
+
+
+
+
+
+
+   /* footer starts here */
+
+
+ #footer{
+    height: 455px;
+    background: #FFF2F1;
+    padding: 246px 146px;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+ 
+}
+h3{
+     margin: 0;
+     font-size: 22px;
+     letter-spacing: 1px;
+     margin-bottom: 9px;
+}
+#fcont p{
+   margin-bottom: 9px;
+}
+
+.feild input{
+    width: 70%;
+    padding: 12px;
+    border: none;
+    font-size: 15px;
+    border-radius: 4px 0 0 4px ;
+}
+.feild button{
+   color: white;
+   background: #FF136F;
+    padding: 12px;
+    border: none;
+    font-size: 15px;
+    border-radius: 4px 0 0 4px ;
+} 
